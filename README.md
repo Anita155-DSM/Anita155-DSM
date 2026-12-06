@@ -73,9 +73,10 @@ const anahi = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="https://api.iconify.design/tabler/device-mobile.svg?color=%2310b981" width="22" /> <a href="https://github.com/Anita155-DSM/tp-integrador-REACT-NATIVE">App con React Native</a></h3>
-      Trabajo integrador de desarrollo mobile.<br/><br/>
+      <h3><img src="https://api.iconify.design/tabler/device-mobile.svg?color=%2310b981" width="22" /> <a href="https://github.com/Anita155-DSM/tp-integrador-REACT-NATIVE">Biblioteca IPF</a></h3>
+      App mobile para consultar el catálogo, reservar libros o anotarse en lista de espera y escanear el código de barras con la cámara. TypeScript estricto, Expo Router y tests con Jest.<br/><br/>
       <img src="https://img.shields.io/badge/React_Native-064e3b?style=flat-square&logo=react&logoColor=6ee7b7" />
+      <img src="https://img.shields.io/badge/Expo-064e3b?style=flat-square&logo=expo&logoColor=6ee7b7" />
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://api.iconify.design/tabler/heart-rate-monitor.svg?color=%2310b981" width="22" /> <a href="https://github.com/Anita155-DSM/maternal-health-risk-predict">Riesgo en salud materna</a></h3>
