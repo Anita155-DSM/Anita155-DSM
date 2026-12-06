@@ -1,41 +1,95 @@
-<!-- ================= HEADER ================= --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:39D353&height=190&section=header&text=Anah%C3%AD%20P%C3%A9rez&fontSize=44&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=Full%20Stack%20Developer&descAlignY=55&descSize=18" width="100%"/> </p> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=520&lines=%C2%A1Hola!+Soy+Anah%C3%AD+%F0%9F%91%8B;Hi!+I'm+Anah%C3%AD+%F0%9F%92%9A;Web+%26+Mobile+Developer;Aprendiendo+TypeScript+%F0%9F%9A%80" alt="Typing SVG" /> </p> <p align="center"> <img src="https://media.giphy.com/media/3o7TKsj0XnU5YV4zD2/giphy.gif" width="280" alt="Gato programando"/> </p>
-💚 Sobre mí | About me
-
-ES: Soy una apasionada del desarrollo web y móvil, actualmente cursando la carrera de Desarrollo de Software Multiplataforma en el Instituto Politécnico Formosa. Me enfoco en crear soluciones digitales escalables y seguras.
-
-EN: I'm a passionate web and mobile developer, currently studying Multiplatform Software Development at Instituto Politécnico Formosa. I focus on creating scalable and secure digital solutions.
-
-js
-const anahi = {
-  rol: "Full Stack Developer",
-  estudiando: "Desarrollo de Software Multiplataforma",
-  aprendiendo: ["TypeScript"],
-  enfoque: ["Web", "Mobile", "Seguridad"],
-};
-🌱 Aprendiendo ahora | Currently learning
-<p align="left"> <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=39D353"/> </p>
-🛠 Mi Stack Tecnológico | Tech Stack
-
-▸ LANGUAGES
-
-<p align="left"> <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=39D353"/> <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=39D353"/> <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=39D353"/> <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=39D353"/> </p>
-
-▸ FRAMEWORKS & LIBRARIES
-
-<p align="left"> <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=39D353"/> <img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=39D353"/> <img src="https://img.shields.io/badge/Bootstrap-0D1117?style=for-the-badge&logo=bootstrap&logoColor=39D353"/> <img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwind-css&logoColor=39D353"/> <img src="https://img.shields.io/badge/Express.js-0D1117?style=for-the-badge&logo=express&logoColor=39D353"/> <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=39D353"/> </p>
-
-▸ BACKEND & SECURITY
-
-<p align="left"> <img src="https://img.shields.io/badge/JWT-0D1117?style=for-the-badge&logo=jsonwebtokens&logoColor=39D353"/> <img src="https://img.shields.io/badge/NPM-0D1117?style=for-the-badge&logo=npm&logoColor=39D353"/> <img src="https://img.shields.io/badge/XAMPP-0D1117?style=for-the-badge&logo=xampp&logoColor=39D353"/> </p>
-
-▸ DATABASES
-
-<p align="left"> <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=39D353"/> <img src="https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=39D353"/> <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=39D353"/> </p>
-
-▸ HOSTING
-
-<p align="left"> <img src="https://img.shields.io/badge/Netlify-0D1117?style=for-the-badge&logo=netlify&logoColor=39D353"/> </p>
-📊 Estadísticas | GitHub Stats
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=C9D1D9"/> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9"/> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=TU_USUARIO&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=39D353"/> </p> <p align="center"> <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&bg_color=0D1117&color=39D353&line=39D353&point=FFFFFF&area=true&area_color=39D353&hide_border=true"/> </p>
-📫 Conectemos | Let's Connect
-<p align="left"> <a href="https://www.instagram.com/yvng_ann/"> <img src="https://img.shields.io/badge/@yvng__ann-0D1117?style=for-the-badge&logo=instagram&logoColor=39D353"/> </a> <a href="mailto:anahiperezdsm@gmail.com"> <img src="https://img.shields.io/badge/anahiperezdsm@gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=39D353"/> </a> </p> <!-- ================= FOOTER ================= --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,100:0D1117&height=120&section=footer" width="100%"/> </p>
+# Hola, soy Anahí Pérez 👋
+ 
+**Desarrollador Full Stack con foco en backend** · Técnico Superior en Desarrollo de Software Multiplataforma (Instituto Politécnico Formosa) · Formosa, Argentina 🇦🇷
+ 
+Construyo APIs seguras y bien testeadas con Node.js y TypeScript, y me gusta pensar en la seguridad y la calidad desde el primer día.
+ 
+- 🏛️ Mi trabajo final: el backend de un **sistema de gestión para la Cámara PyME de Formosa**, con pagos online, tareas automáticas y más de 1.450 tests.
+- 🧩 Programo con POO, principios SOLID y patrones de diseño (Observer, Adapter, Factory Method, Singleton).
+- 🔐 Me interesa la seguridad de APIs: autenticación, control de acceso, webhooks firmados y OWASP API Security.
+- 🌱 Ahora estoy aprendiendo **AWS** (S3, Lambda y DynamoDB).
+- 💼 Busco mi primera experiencia profesional como desarrollador backend o full stack.
+ 
+---
+ 
+## 🛠️ Tecnologías
+ 
+**Backend**
+ 
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+ 
+**Bases de datos**
+ 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat&logo=sequelize&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+ 
+**Frontend y mobile**
+ 
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+ 
+**Testing y herramientas**
+ 
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white)
+![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat&logo=mercadopago&logoColor=white)
+ 
+---
+ 
+## 🚀 Proyectos destacados
+ 
+### [CAPYMEF-2026](https://github.com/Anita155-DSM/CAPYMEF-2026)
+Sistema de gestión para la Cámara de Pequeñas y Medianas Empresas de Formosa, hecho para un cliente real como trabajo final, en un equipo de 3 personas. Estuve a cargo del **backend y la base de datos**.
+- Pagos online con Mercado Pago: webhook firmado con HMAC-SHA256 y verificación del pago real antes de acreditarlo
+- Tareas programadas para cuotas, recordatorios por mail y control de mora
+- Archivos privados con URLs temporales, bloqueo de login con auditoría y protección contra SSRF
+- **1.453 tests** con Vitest y Supertest, verificados con mutation testing
+ 
+`Node.js` `Express 5` `PostgreSQL` `Sequelize` `JWT` `Vitest`
+ 
+### [Informe OWASP API Security](https://github.com/Anita155-DSM/Informe-OWASP-API-Security)
+Análisis de las vulnerabilidades más comunes en APIs según OWASP y cómo prevenirlas. `TypeScript`
+ 
+### [Refactorización de un servidor con SOLID](https://github.com/Anita155-DSM/refactorizacion-servidor-SOLID)
+Refactorización de un servidor aplicando los principios SOLID. `TypeScript`
+ 
+### [Agente de IA con Google ADK](https://github.com/Anita155-DSM/agent_adk_perez_anahi)
+Agente de inteligencia artificial desarrollado con el Agent Development Kit de Google. `Python`
+ 
+### [App mobile con React Native](https://github.com/Anita155-DSM/tp-integrador-REACT-NATIVE)
+Trabajo integrador de desarrollo mobile. `TypeScript` `React Native`
+ 
+### [Predicción de riesgo en salud materna](https://github.com/Anita155-DSM/maternal-health-risk-predict)
+Modelo de machine learning para predecir el nivel de riesgo en la salud materna. `Python` `Jupyter`
+ 
+---
+ 
+## 📊 Estadísticas
+ 
+![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=Anita155-DSM&show_icons=true&hide_border=true&count_private=true)
+![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=Anita155-DSM&layout=compact&hide_border=true)
+ 
+---
+ 
+## 🌎 In English
+ 
+Full Stack Developer focused on backend (Node.js, TypeScript, Express, PostgreSQL), recently graduated in Multiplatform Software Development. I build secure, well-tested APIs: my final project's backend includes online payments with signed webhooks, scheduled jobs and 1,450+ tests verified with mutation testing. Open to my first professional role, remote or in Argentina.
+ 
+---
+ 
+## 📫 Contacto
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-PERFIL)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:TU-MAIL)
+ 
