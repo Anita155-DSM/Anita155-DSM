@@ -91,16 +91,11 @@ const anahi = {
 ## <img src="https://api.iconify.design/tabler/chart-dots.svg?color=%2310b981" width="24" /> Estadísticas
  
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anita155-DSM&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=6ee7b7&text_color=d1fae5" alt="Estadísticas" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anita155-DSM&layout=compact&hide_border=true&bg_color=0d1117&title_color=10b981&text_color=d1fae5" alt="Lenguajes" />
-</p>
- 
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Anita155-DSM&hide_border=true&background=0d1117&ring=10b981&fire=6ee7b7&currStreakLabel=10b981&sideLabels=d1fae5&currStreakNum=d1fae5&sideNums=d1fae5&dates=6ee7b7&stroke=064e3b" alt="Racha" />
 </p>
  
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anita155-DSM&bg_color=0d1117&color=d1fae5&line=10b981&point=6ee7b7&area=true&area_color=064e3b&hide_border=true" alt="Actividad" />
+  <img src="https://ghchart.rshah.org/10b981/Anita155-DSM" alt="Contribuciones" width="100%" />
 </p>
  
 ---
